@@ -1,0 +1,25 @@
+﻿================================================================================
+BITÁCORA DE PROYECTO — SUPER MOUSE (mouse-pwa)
+================================================================================
+Fecha: 2026-12-07
+Número de avance: 02
+Tema: Estructuración y documentación por secciones de index.html (sin cambios de lógica)
+Estado: Completado, respaldo .bak eliminado y carpeta verificada
+--------------------------------------------------------------------------------
+1. ACCIONES REALIZADAS (TAREA 2 DE 2)
+   - Se creó respaldo temporal index.html.bak antes de editar.
+   - Se documentó y dividió index.html en 4 bloques principales numerados
+     ([1] Metadatos PWA, [2] Estilos visuales, [3] Estructura interactiva,
+     [4] Lógica de cliente) con sub-bloques claros sin alterar ninguna regla,
+     ID, SVG ni evento táctil/WebSocket.
+   - Se eliminó index.html.bak tras aplicar los cambios.
+
+2. RESUMEN DEL DÍA (2 DE 2 TAREAS ACOTADAS COMPLETADAS)
+   - main.py e index.html estructurados y comentados de mayor a menor.
+   - Registradas bitacora_2026-12-07_01_orden_main.txt y
+     bitacora_2026-12-07_02_orden_index.txt en UTF-8.
+
+3. PRÓXIMO PASO (PRÓXIMA SESIÓN)
+   - Verificar en navegador (Ctrl + Shift + R y consola F12) y, si todo está
+     conforme, sincronizar en GitHub (Hábito 10) antes de añadir nuevas funciones.
+================================================================================

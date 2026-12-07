@@ -1,0 +1,25 @@
+﻿================================================================================
+BITÁCORA DE PROYECTO — SUPER MOUSE (mouse-pwa)
+================================================================================
+Fecha: 2026-12-07
+Número de avance: 01
+Tema: Auditoría inicial y estructuración documentada de main.py (sin cambios de lógica)
+Estado: Verificado con py_compile y respaldo .bak limpiado
+--------------------------------------------------------------------------------
+1. UBICACIÓN Y PUNTO DE PARTIDA
+   - Repositorio NEHV-PY/mouse-pwa clonado en C:\Users\Nestor\mouse-pwa (commit 37b2594).
+   - Se mapeó main.py con soporte para move, click, scroll, drag_start/drag_end,
+     zoom, text, key, hotkey y system (sleep).
+
+2. ACCIONES REALIZADAS (TAREA 1 DE 2)
+   - Se creó respaldo temporal main.py.bak antes de editar.
+   - Se organizó main.py de mayor a menor con cabecera de módulo y 4 secciones
+     numeradas: [1] Importaciones y configuración, [2] Rutas HTTP, [3] Manejadores
+     de acciones WebSocket (_procesar_raton, _procesar_teclado_y_zoom,
+     _procesar_sistema) y [4] Endpoint /ws/mouse.
+   - Se eliminó main.py.bak tras validar sintaxis.
+
+3. PRÓXIMO PASO
+   - Tarea 2 de 2: Mapear y documentar por secciones claras index.html sin alterar
+     su comportamiento visual ni táctil.
+================================================================================
